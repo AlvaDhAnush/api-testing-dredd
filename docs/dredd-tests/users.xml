@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Dredd Tests" tests="19" failures="9" errors="0" skip="5" timestamp="Thu, 31 Jul 2025 04:05:11 GMT" time="3.424">
+<testcase name="POST (201) /users" time="0.175"><failure><![CDATA[Message:
+statusCode: Expected status code '201', but got '409'.
+
+Request:
+method: POST
+uri: /users
+headers: 
+    Content-Type: application/json
+    User-Agent: Dredd/14.1.0 (Linux 6.14.0-24-generic; x64)
+
+body: 
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "age": 30,
+  "address": "123 Main Street",
+  "dob": "1996-05-15"
+}
+
+Expected:
+headers: 
+
+statusCode: 201
+
+Actual:
+statusCode: 409
+headers: 
+    content-type: application/json; charset=utf-8
+    access-control-allow-credentials: true
+    vary: origin
+    cache-control: no-cache
+    content-length: 65
+    date: Thu, 31 Jul 2025 04:05:09 GMT
+    connection: close
+
+bodyEncoding: utf-8
+body: 
+{
+  "success": false,
+  "message": "User with this email already exists"
+}
+]]></failure></testcase>
+<testcase name="POST (400) /users" time="0.107"><failure><![CDATA[Message:
+statusCode: Expected status code '400', but got '409'.
+
+Request:
+method: POST
+uri: /users
+headers: 
+    Content-Type: application/json
+    User-Agent: Dredd/14.1.0 (Linux 6.14.0-24-generic; x64)
+
+body: 
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "age": 30,
+  "address": "123 Main Street",
+  "dob": "1996-05-15"
+}
+
+Expected:
+headers: 
+
+statusCode: 400
+
+Actual:
+statusCode: 409
+headers: 
+    content-type: application/json; charset=utf-8
+    access-control-allow-credentials: true
+    vary: origin
+    cache-control: no-cache
+    content-length: 65
+    date: Thu, 31 Jul 2025 04:05:09 GMT
+    connection: close
+
+bodyEncoding: utf-8
+body: 
+{
+  "success": false,
+  "message": "User with this email already exists"
+}
+]]></failure></testcase>
+<testcase name="POST (409) /users" time="0.106"/>
+<testcase name="POST (500) /users" time="NaN"><skipped/></testcase>
+<testcase name="GET (200) /users" time="0.118"/>
+<testcase name="GET (500) /users" time="NaN"><skipped/></testcase>
+<testcase name="GET (200) /users/507f1f77bcf86cd799439011" time="0.093"><failure><![CDATA[Message:
+statusCode: Expected status code '200', but got '404'.
+
+Request:
+method: GET
+uri: /users/507f1f77bcf86cd799439011
+headers: 
+    User-Agent: Dredd/14.1.0 (Linux 6.14.0-24-generic; x64)
+
+body: 
+
+
+Expected:
+headers: 
+
+statusCode: 200
+
+Actual:
+statusCode: 404
+headers: 
+    content-type: application/json; charset=utf-8
+    access-control-allow-credentials: true
+    vary: origin
+    cache-control: no-cache
+    content-length: 44
+    date: Thu, 31 Jul 2025 04:05:10 GMT
+    connection: close
+
+bodyEncoding: utf-8
+body: 
+{
+  "success": false,
+  "message": "User not found"
+}
+]]></failure></testcase>
+<testcase name="GET (400) /users/507f1f77bcf86cd799439011" time="0.095"><failure><![CDATA[Message:
+statusCode: Expected status code '400', but got '404'.
+
+Request:
+method: GET
+uri: /users/507f1f77bcf86cd799439011
+headers: 
+    User-Agent: Dredd/14.1.0 (Linux 6.14.0-24-generic; x64)
+
+body: 
+
+
+Expected:
+headers: 
+
+statusCode: 400
+
+Actual:
+statusCode: 404
+headers: 
+    content-type: application/json; charset=utf-8
+    access-control-allow-credentials: true
+    vary: origin
+    cache-control: no-cache
+    content-length: 44
+    date: Thu, 31 Jul 2025 04:05:10 GMT
+    connection: close
+
+bodyEncoding: utf-8
+body: 
+{
+  "success": false,
+  "message": "User not found"
+}
+]]></failure></testcase>
+<testcase name="GET (404) /users/507f1f77bcf86cd799439011" time="0.095"/>
+<testcase name="GET (500) /users/507f1f77bcf86cd799439011" time="NaN"><skipped/></testcase>
+<testcase name="PUT (200) /users/507f1f77bcf86cd799439011" time="0.095"><failure><![CDATA[Message:
+statusCode: Expected status code '200', but got '404'.
+
+Request:
+method: PUT
+uri: /users/507f1f77bcf86cd799439011
+headers: 
+    Content-Type: application/json
+    User-Agent: Dredd/14.1.0 (Linux 6.14.0-24-generic; x64)
+
+body: 
+{
+  "name": "Jane Doe",
+  "email": "jane.doe@example.com",
+  "age": 32,
+  "address": "456 New Street",
+  "dob": "1992-10-25"
+}
+
+Expected:
+headers: 
+
+statusCode: 200
+
+Actual:
+statusCode: 404
+headers: 
+    content-type: application/json; charset=utf-8
+    access-control-allow-credentials: true
+    vary: origin
+    cache-control: no-cache
+    content-length: 44
+    date: Thu, 31 Jul 2025 04:05:10 GMT
+    connection: close
+
+bodyEncoding: utf-8
+body: 
+{
+  "success": false,
+  "message": "User not found"
+}
+]]></failure></testcase>
+<testcase name="PUT (400) /users/507f1f77bcf86cd799439011" time="0.097"><failure><![CDATA[Message:
+statusCode: Expected status code '400', but got '404'.
+
+Request:
+method: PUT
+uri: /users/507f1f77bcf86cd799439011
+headers: 
+    Content-Type: application/json
+    User-Agent: Dredd/14.1.0 (Linux 6.14.0-24-generic; x64)
+
+body: 
+{
+  "name": "Jane Doe",
+  "email": "jane.doe@example.com",
+  "age": 32,
+  "address": "456 New Street",
+  "dob": "1992-10-25"
+}
+
+Expected:
+headers: 
+
+statusCode: 400
+
+Actual:
+statusCode: 404
+headers: 
+    content-type: application/json; charset=utf-8
+    access-control-allow-credentials: true
+    vary: origin
+    cache-control: no-cache
+    content-length: 44
+    date: Thu, 31 Jul 2025 04:05:10 GMT
+    connection: close
+
+bodyEncoding: utf-8
+body: 
+{
+  "success": false,
+  "message": "User not found"
+}
+]]></failure></testcase>
+<testcase name="PUT (404) /users/507f1f77bcf86cd799439011" time="0.094"/>
+<testcase name="PUT (409) /users/507f1f77bcf86cd799439011" time="0.095"><failure><![CDATA[Message:
+statusCode: Expected status code '409', but got '404'.
+
+Request:
+method: PUT
+uri: /users/507f1f77bcf86cd799439011
+headers: 
+    Content-Type: application/json
+    User-Agent: Dredd/14.1.0 (Linux 6.14.0-24-generic; x64)
+
+body: 
+{
+  "name": "Jane Doe",
+  "email": "jane.doe@example.com",
+  "age": 32,
+  "address": "456 New Street",
+  "dob": "1992-10-25"
+}
+
+Expected:
+headers: 
+
+statusCode: 409
+
+Actual:
+statusCode: 404
+headers: 
+    content-type: application/json; charset=utf-8
+    access-control-allow-credentials: true
+    vary: origin
+    cache-control: no-cache
+    content-length: 44
+    date: Thu, 31 Jul 2025 04:05:11 GMT
+    connection: close
+
+bodyEncoding: utf-8
+body: 
+{
+  "success": false,
+  "message": "User not found"
+}
+]]></failure></testcase>
+<testcase name="PUT (500) /users/507f1f77bcf86cd799439011" time="NaN"><skipped/></testcase>
+<testcase name="DELETE (200) /users/507f1f77bcf86cd799439011" time="0.094"><failure><![CDATA[Message:
+statusCode: Expected status code '200', but got '404'.
+
+Request:
+method: DELETE
+uri: /users/507f1f77bcf86cd799439011
+headers: 
+    User-Agent: Dredd/14.1.0 (Linux 6.14.0-24-generic; x64)
+
+body: 
+
+
+Expected:
+headers: 
+
+statusCode: 200
+
+Actual:
+statusCode: 404
+headers: 
+    content-type: application/json; charset=utf-8
+    access-control-allow-credentials: true
+    vary: origin
+    cache-control: no-cache
+    content-length: 44
+    date: Thu, 31 Jul 2025 04:05:11 GMT
+    connection: close
+
+bodyEncoding: utf-8
+body: 
+{
+  "success": false,
+  "message": "User not found"
+}
+]]></failure></testcase>
+<testcase name="DELETE (400) /users/507f1f77bcf86cd799439011" time="0.093"><failure><![CDATA[Message:
+statusCode: Expected status code '400', but got '404'.
+
+Request:
+method: DELETE
+uri: /users/507f1f77bcf86cd799439011
+headers: 
+    User-Agent: Dredd/14.1.0 (Linux 6.14.0-24-generic; x64)
+
+body: 
+
+
+Expected:
+headers: 
+
+statusCode: 400
+
+Actual:
+statusCode: 404
+headers: 
+    content-type: application/json; charset=utf-8
+    access-control-allow-credentials: true
+    vary: origin
+    cache-control: no-cache
+    content-length: 44
+    date: Thu, 31 Jul 2025 04:05:11 GMT
+    connection: close
+
+bodyEncoding: utf-8
+body: 
+{
+  "success": false,
+  "message": "User not found"
+}
+]]></failure></testcase>
+<testcase name="DELETE (404) /users/507f1f77bcf86cd799439011" time="0.091"/>
+<testcase name="DELETE (500) /users/507f1f77bcf86cd799439011" time="NaN"><skipped/></testcase>
+</testsuite>

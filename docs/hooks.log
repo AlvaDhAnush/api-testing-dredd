@@ -1,0 +1,92 @@
+2025-07-30 20:15:02,314 [INFO] Creating test user.
+2025-07-30 20:15:02,316 [ERROR] Error while creating test user: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /users (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x79fb8e5c2250>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-07-30 20:15:02,359 [INFO] Request URI: /users
+2025-07-30 20:15:02,470 [INFO] Request URI: /users
+2025-07-30 20:15:02,556 [INFO] Request URI: /users
+2025-07-30 20:15:02,643 [INFO] Request URI: /users
+2025-07-30 20:15:02,729 [INFO] Request URI: /users
+2025-07-30 20:15:02,815 [INFO] Request URI: /users
+2025-07-30 20:15:02,900 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:02,985 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:03,070 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:03,156 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:03,242 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:03,330 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:03,427 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:03,513 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:03,600 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:03,686 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:03,772 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:03,856 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:03,942 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:04,027 [WARNING] No test user ID available for cleanup.
+2025-07-30 20:15:11,563 [INFO] Creating test user.
+2025-07-30 20:15:11,566 [ERROR] Error while creating test user: HTTPConnectionPool(host='localhost', port=3000): Max retries exceeded with url: /users (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7264ce3766d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+2025-07-30 20:15:11,608 [INFO] Request URI: /users
+2025-07-30 20:15:11,708 [INFO] Request URI: /users
+2025-07-30 20:15:11,794 [INFO] Request URI: /users
+2025-07-30 20:15:11,878 [INFO] Request URI: /users
+2025-07-30 20:15:11,964 [INFO] Request URI: /users
+2025-07-30 20:15:12,049 [INFO] Request URI: /users
+2025-07-30 20:15:12,134 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:12,220 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:12,306 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:12,391 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:12,476 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:12,562 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:12,647 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:12,732 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:12,816 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:12,902 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:12,987 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:13,072 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:13,157 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:15:13,243 [WARNING] No test user ID available for cleanup.
+2025-07-30 20:18:53,668 [INFO] Creating test user.
+2025-07-30 20:18:54,102 [INFO] Test User created: {'success': True, 'message': 'User created successfully', 'data': {'name': 'Test User', 'email': 'testuser2674@example.com', 'age': 25, 'address': '123 Test Street', 'dob': '1998-01-01T00:00:00.000Z', '_id': '688a30d635fae6d6fb5de98d', 'createdAt': '2025-07-30T14:48:54.089Z', 'updatedAt': '2025-07-30T14:48:54.089Z', '__v': 0}}
+2025-07-30 20:18:54,102 [INFO] Extracted user ID: 688a30d635fae6d6fb5de98d
+2025-07-30 20:18:54,104 [INFO] Request URI: /users
+2025-07-30 20:18:54,302 [INFO] Request URI: /users
+2025-07-30 20:18:54,447 [INFO] Request URI: /users
+2025-07-30 20:18:54,586 [INFO] Request URI: /users
+2025-07-30 20:18:54,723 [INFO] Request URI: /users
+2025-07-30 20:18:55,251 [INFO] Request URI: /users
+2025-07-30 20:18:55,389 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:18:55,954 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:18:56,092 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:18:56,231 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:18:56,366 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:18:56,916 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:18:57,054 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:18:57,192 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:18:57,330 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:18:57,467 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:18:57,992 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:18:58,128 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:18:58,263 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-30 20:18:58,357 [INFO] Cleaning up test data
+2025-07-30 20:18:58,370 [INFO] Test data deleted successfully.
+2025-07-31 09:35:09,150 [INFO] Creating test user.
+2025-07-31 09:35:09,166 [INFO] Test User created: {'success': True, 'message': 'User created successfully', 'data': {'name': 'Test User', 'email': 'testuser2196@example.com', 'age': 25, 'address': '123 Test Street', 'dob': '1998-01-01T00:00:00.000Z', '_id': '688aeb7535fae6d6fb5de996', 'createdAt': '2025-07-31T04:05:09.161Z', 'updatedAt': '2025-07-31T04:05:09.161Z', '__v': 0}}
+2025-07-31 09:35:09,166 [INFO] Extracted user ID: 688aeb7535fae6d6fb5de996
+2025-07-31 09:35:09,208 [INFO] Request URI: /users
+2025-07-31 09:35:09,428 [INFO] Request URI: /users
+2025-07-31 09:35:09,579 [INFO] Request URI: /users
+2025-07-31 09:35:09,728 [INFO] Request URI: /users
+2025-07-31 09:35:09,871 [INFO] Request URI: /users
+2025-07-31 09:35:10,032 [INFO] Request URI: /users
+2025-07-31 09:35:10,170 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-31 09:35:10,305 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-31 09:35:10,442 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-31 09:35:10,579 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-31 09:35:10,715 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-31 09:35:10,852 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-31 09:35:10,991 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-31 09:35:11,127 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-31 09:35:11,265 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-31 09:35:11,410 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-31 09:35:11,546 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-31 09:35:11,681 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-31 09:35:11,815 [INFO] Request URI: /users/507f1f77bcf86cd799439011
+2025-07-31 09:35:11,910 [INFO] Cleaning up test data
+2025-07-31 09:35:11,920 [INFO] Test data deleted successfully.
